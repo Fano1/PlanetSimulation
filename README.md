@@ -118,10 +118,8 @@ Modify these constants in the script as needed for performance or accuracy.
 1. **Gravitational Force**
 
    The gravitational force between two bodies A and B is given by:
+   ![Formula](https://latex.codecogs.com/svg.image?F=G%20\frac{m_A%20m_B}{r^2})
 
-   \[
-   F = G \frac{m_A m_B}{r^2}
-   \]
 
    where:
    - \( G \) is the gravitational constant
